@@ -1,0 +1,15 @@
+{
+  "name": "openapi-mock-generator",
+  "version": "1.0.0",
+  "description": "Generate mock data from OpenAPI/Swagger schema for model testing",
+  "main": "generate-mocks.js",
+  "type": "module",
+  "scripts": {
+    "mock": "node generate-mocks.js ../api_docs.json ../mock-responses.json models",
+    "mock:routes": "node generate-mocks.js ../api_docs.json ../mock-routes.json routes",
+    "mock:all": "node generate-mocks.js ../api_docs.json ../mock-all.json all"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.3.0"
+  }
+}
